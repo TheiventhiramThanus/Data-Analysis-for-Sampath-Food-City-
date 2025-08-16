@@ -1,0 +1,88 @@
+2025-07-21 23:00:33,664 - INFO - Loaded 44889 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx
+2025-07-21 23:00:33,677 - INFO - Loaded 44889 rows from food_city_srilanka_renamed_branches_products.xlsx for May 2024 - April 2025
+2025-07-21 23:06:25,526 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:06:28,261 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:06:28,263 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:06:28,264 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:07:23,158 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:07:23,158 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:07:23,158 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:08:49,193 - ERROR - Missing columns in Stock Management sheet: {'Amount', 'Date'}
+2025-07-21 23:08:49,193 - ERROR - Error processing Excel file C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: Missing columns: {'Amount', 'Date'}
+2025-07-21 23:08:49,193 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: Missing columns: {'Amount', 'Date'}
+2025-07-21 23:08:49,194 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:10:08,584 - WARNING - Missing columns in Stock Management sheet: {'Date', 'Amount'}
+2025-07-21 23:10:08,586 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:10:08,586 - WARNING - Date column not found; some analyses may be limited.
+2025-07-21 23:10:08,586 - INFO - Loaded 2400 rows from food_city_srilanka_renamed_branches_products.xlsx
+2025-07-21 23:10:36,435 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:10:38,947 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:10:38,949 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:10:38,949 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:10:48,599 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:10:48,599 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:10:48,599 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:10:57,611 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:10:57,612 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:10:57,612 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:10,709 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:10,709 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:10,709 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:24,208 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:24,208 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:24,208 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:30,850 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:30,851 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:30,851 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:38,566 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:38,566 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:38,566 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:51,716 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:51,716 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:51,716 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:11:59,243 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-21 23:11:59,243 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-21 23:11:59,243 - ERROR - Cannot proceed without data. Exiting.
+2025-07-21 23:13:21,766 - INFO - Loaded 2600 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\modified_foodcity_all_sheets.xlsx (Stock Management)
+2025-07-21 23:13:21,768 - WARNING - Date column not found; some analyses may be limited.
+2025-07-21 23:13:21,768 - INFO - Loaded 2600 rows from modified_foodcity_all_sheets.xlsx
+2025-07-21 23:13:21,768 - WARNING - Data loaded without cleaning; ensure data quality for accurate analysis.
+2025-07-21 23:13:27,094 - ERROR - Error in Monthly Sales: 'Date'
+2025-07-21 23:13:35,317 - ERROR - Error in Price Analysis: 'Date'
+2025-07-21 23:15:44,456 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:26:43,101 - WARNING - Missing columns in Product Data sheet: {'Unit_Price (LKR)'}
+2025-07-21 23:26:43,101 - INFO - Loaded 60 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\foodcity.xlsx (Product Data)
+2025-07-21 23:26:43,104 - INFO - Loaded 60 rows from foodcity.xlsx
+2025-07-21 23:26:43,104 - WARNING - Data loaded without cleaning; ensure data quality for accurate analysis.
+2025-07-21 23:27:56,112 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:27:58,470 - WARNING - Missing columns in Product Data sheet: {'Quantity', 'Branch', 'Amount', 'Unit_Price (LKR)'}
+2025-07-21 23:27:58,471 - INFO - Loaded 60 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\foodcity.xlsx (Product Data)
+2025-07-21 23:27:58,474 - INFO - Loaded 60 rows from foodcity.xlsx
+2025-07-21 23:27:58,474 - WARNING - Data loaded without cleaning; ensure data quality for accurate analysis.
+2025-07-21 23:28:03,182 - ERROR - 'Unit_Price (LKR)' column missing for product 'Biscuits'
+2025-07-21 23:30:27,367 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:30:32,881 - INFO - Loaded 44889 rows from food_city_srilanka_renamed_branches_products.xlsx
+2025-07-21 23:30:32,882 - WARNING - Data loaded without cleaning; ensure data quality for accurate analysis.
+2025-07-21 23:30:52,607 - INFO - 
+Application interrupted by user. Exiting.
+2025-07-21 23:31:10,500 - WARNING - Missing columns in data: {'Amount', 'Quantity', 'Branch'}
+2025-07-21 23:31:10,500 - INFO - Loaded 60 rows from C:\Users\thanu\OneDrive\Desktop\ap\modified_foodcity_all_sheets.xlsx
+2025-07-21 23:31:44,372 - WARNING - Missing columns in data: {'Branch', 'Amount', 'Quantity'}
+2025-07-21 23:31:44,372 - INFO - Loaded 60 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\foodcity.xlsx
+2025-07-21 23:32:05,267 - WARNING - Missing columns in data: {'Branch', 'Amount', 'Quantity'}
+2025-07-21 23:32:05,267 - INFO - Loaded 60 rows from C:\Users\thanu\OneDrive\Desktop\ap\modified_foodcity_all_sheets.xlsx
+2025-07-22 07:22:01,071 - WARNING - Missing columns in Product Data sheet: {'Amount', 'Quantity', 'Branch', 'Unit_Price (LKR)'}
+2025-07-22 07:22:01,072 - INFO - Loaded 240 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Product Data)
+2025-07-22 07:22:01,078 - INFO - Loaded 240 rows from food_city_srilanka_renamed_branches_products.xlsx
+2025-07-22 07:22:01,078 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Branch'
+2025-07-22 07:22:01,078 - ERROR - Cannot proceed without data. Exiting.
+2025-07-22 07:27:43,554 - WARNING - Missing columns in Product Data sheet: {'Amount', 'Branch', 'Quantity', 'Unit_Price (LKR)'}
+2025-07-22 07:27:43,554 - INFO - Loaded 240 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Product Data)
+2025-07-22 07:28:04,601 - INFO - Loaded 2400 rows from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx (Stock Management)
+2025-07-22 07:28:04,601 - ERROR - Error loading data from C:\Users\thanu\OneDrive\Desktop\Sampath Food City\food_city_srilanka_renamed_branches_products.xlsx: 'Date'
+2025-07-22 07:28:04,601 - ERROR - Cannot proceed without data. Exiting.
